@@ -93,7 +93,7 @@ export const FAQ = () => {
         <div className="text-center mt-12">
           <p className="text-gray-600 mb-4">Still have questions?</p>
           <a
-            href="mailto:support@findashos.com"
+            href="mailto:support@leverage100x.com"
             className="text-green-600 hover:text-green-700 font-semibold hover:underline"
           >
             Contact our support team →
