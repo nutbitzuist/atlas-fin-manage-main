@@ -103,7 +103,7 @@ export const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:support@findashos.com"
+                  href="mailto:support@leverage100x.com"
                   className="text-sm hover:text-green-400 transition-colors"
                 >
                   Contact
