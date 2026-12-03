@@ -1140,8 +1140,8 @@ const Settings = () => {
 
                 <div className="text-center text-sm text-muted-foreground">
                   Or email us at{" "}
-                  <a href="mailto:support@findashos.com" className="text-primary hover:underline">
-                    support@findashos.com
+                  <a href="mailto:support@leverage100x.com" className="text-primary hover:underline">
+                    support@leverage100x.com
                   </a>
                 </div>
               </CardContent>
